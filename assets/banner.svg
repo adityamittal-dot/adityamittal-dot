@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Aditya Mittal — Full Stack Engineer, AI Integration</title>
+  <desc id="d">Animated banner with Aditya's green blobatar mascot, the same one on his portfolio.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#52c77a" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fade" cx="35%" cy="50%" r="75%">
+      <stop offset="0" stop-color="#111315" stop-opacity="0"/>
+      <stop offset="1" stop-color="#111315" stop-opacity=".95"/>
+    </radialGradient>
+    <radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .glow{animation:drift 18s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+    .g2{animation-duration:23s;animation-delay:-7s}
+    .g3{animation-duration:27s;animation-delay:-13s}
+    @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(90px,-30px) scale(1.15)}100%{transform:translate(-60px,25px) scale(.9)}}
+    .grid{animation:pan 6s linear infinite}
+    @keyframes pan{to{transform:translate(40px,40px)}}
+    .dot{animation:rise linear infinite;opacity:0}
+    @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.8}85%{opacity:.5}100%{transform:translateY(-300px);opacity:0}}
+    .name{font:700 64px 'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:-2px;fill:#e8eae5}
+    .role{font:500 24px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#52c77a}
+    .mono{font:400 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8f948d}
+    .ok{fill:#52c77a}
+    .in{animation:in .7s cubic-bezier(.23,1,.32,1) backwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}
+    @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .caret{animation:blinkc 1.1s steps(1) infinite}
+    @keyframes blinkc{50%{opacity:0}}
+
+    /* Mascot: same paths, colours and idle timings as the portfolio blobatar,
+       amplified a little because it shows much smaller here. */
+    .sway{transform-box:view-box;transform-origin:50px 82px;animation:sway 6s ease-in-out infinite}
+    @keyframes sway{0%,100%{transform:rotate(-4deg) translateX(-2px)}50%{transform:rotate(4deg) translateX(2px)}}
+    .bob{animation:bob 1.7s ease-in-out infinite alternate}
+    @keyframes bob{to{transform:translateY(-4px)}}
+    .breathe{transform-box:view-box;transform-origin:50px 80px;animation:breathe 1.4s ease-in-out -1.2s infinite alternate}
+    @keyframes breathe{to{transform:scale(1.035,.97)}}
+    .eyes{animation:look 6.874s linear -.613s infinite}
+    @keyframes look{0%,15%{transform:none}16.5%,31%{transform:translate(-2.3px,2.1px)}32.5%,47%{transform:translate(2.9px,-.2px)}48.5%,63%{transform:translate(-.4px,-2px)}64.5%,79%{transform:translate(2.2px,1.9px)}80.5%,98.5%{transform:translate(-2.9px,.3px)}100%{transform:none}}
+    .eye{transform-box:fill-box;transform-origin:center;animation:blink 4.953s linear -.628s infinite}
+    @keyframes blink{0%,95%{transform:scaleY(1)}97%{transform:scaleY(.08)}99%,100%{transform:scaleY(1)}}
+    .shadow{transform-box:fill-box;transform-origin:center;animation:shade 1.7s ease-in-out infinite alternate}
+    @keyframes shade{to{transform:scaleX(.88);opacity:.7}}
+
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{opacity:.6}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#111315"/>
+    <circle class="glow" cx="260" cy="90" r="150" fill="#157a3a" opacity=".55" filter="url(#soft)"/>
+    <circle class="glow g2" cx="900" cy="260" r="170" fill="#24583a" opacity=".7" filter="url(#soft)"/>
+    <circle class="glow g3" cx="640" cy="40" r="110" fill="#52c77a" opacity=".22" filter="url(#soft)"/>
+    <rect class="grid" x="-40" y="-40" width="1280" height="400" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#fade)"/>
+
+    <g fill="#52c77a">
+      <circle class="dot" cx="90"  cy="330" r="2"   style="animation-duration:9s;animation-delay:-1s"/>
+      <circle class="dot" cx="210" cy="330" r="1.5" style="animation-duration:12s;animation-delay:-6s"/>
+      <circle class="dot" cx="360" cy="330" r="2.5" style="animation-duration:10s;animation-delay:-3s"/>
+      <circle class="dot" cx="520" cy="330" r="1.5" style="animation-duration:14s;animation-delay:-9s"/>
+      <circle class="dot" cx="680" cy="330" r="2"   style="animation-duration:11s;animation-delay:-5s"/>
+      <circle class="dot" cx="790" cy="330" r="1.5" style="animation-duration:8s;animation-delay:-2s"/>
+      <circle class="dot" cx="1010" cy="330" r="2"  style="animation-duration:13s;animation-delay:-7s"/>
+      <circle class="dot" cx="1140" cy="330" r="2.5" style="animation-duration:10s;animation-delay:-4s"/>
+    </g>
+
+    <g transform="translate(70 0)">
+      <text class="mono in d1" x="0" y="96"><tspan class="ok">●</tspan> hi there, I'm</text>
+      <text class="name in d2" x="-3" y="164">Aditya Mittal</text>
+      <text class="role in d3" x="0" y="206">Full Stack Engineer · AI Integration</text>
+      <text class="mono in d3" x="0" y="252">$ django · react · next.js · aws · gemini <tspan class="ok caret">▋</tspan></text>
+    </g>
+
+    <!-- mascot -->
+    <svg x="850" y="20" width="290" height="290" viewBox="0 0 100 100" overflow="visible">
+      <ellipse class="shadow" cx="50" cy="86" rx="24" ry="3.4" fill="url(#shadow)"/>
+      <g class="sway"><g class="bob"><g class="breathe">
+        <path fill="#62bf79" d="M76.23 44.57C81.26 73.27 80.51 74.44 53.89 79.1C27.27 83.77 26.16 82.93 21.13 54.23C16.1 25.53 16.86 24.36 43.47 19.69C70.09 15.03 71.2 15.87 76.23 44.57Z"/>
+        <g class="eyes" fill="#09120b">
+          <path class="eye" d="M44.44 50.36C44.67 55.95 44.66 55.98 42.56 56.06C40.46 56.14 40.45 56.12 40.22 50.53C40 44.93 40.01 44.91 42.11 44.82C44.21 44.74 44.22 44.76 44.44 50.36Z"/>
+          <path class="eye" d="M56.1 51.06C56.17 57 56.16 57.03 54.18 57.05C52.19 57.08 52.18 57.05 52.11 51.1C52.04 45.15 52.05 45.13 54.04 45.1C56.02 45.08 56.03 45.11 56.1 51.06Z"/>
+        </g>
+      </g></g></g>
+    </svg>
+  </g>
+</svg>

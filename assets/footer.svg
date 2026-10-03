@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Animated waves">
+  <style>
+    .w{animation:slide linear infinite}
+    .w1{animation-duration:14s}
+    .w2{animation-duration:9s;animation-direction:reverse}
+    .w3{animation-duration:6s}
+    @keyframes slide{to{transform:translateX(-1200px)}}
+    @media (prefers-reduced-motion:reduce){.w{animation:none}}
+  </style>
+  <defs>
+    <path id="wave" d="M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 T1500 60 T1800 60 T2100 60 T2400 60 V120 H0Z"/>
+  </defs>
+  <use class="w w1" href="#wave" y="10" fill="#24583a" opacity=".55"/>
+  <use class="w w2" href="#wave" y="30" fill="#157a3a" opacity=".55"/>
+  <use class="w w3" href="#wave" y="48" fill="#52c77a" opacity=".45"/>
+</svg>
